@@ -1,0 +1,31 @@
+===EMAIL_START===
+From: xyz@gmail.com
+Subject: Follow up on Deck Review
+
+Hi XYZ,
+
+I hope you're doing well. I wanted to follow up regarding the xyz Deck, which, as discussed in yesterday's Scrum, is critical for the upcoming Summit.
+
+The review call was initially scheduled for 9:30 PM yesterday and later moved to 2 PM today based on your request. However, I understand you are unavailable at that time as well. To keep things moving, I've rescheduled the review to 6:00 PM today.
+
+I'd like to emphasize the importance of being available and responsive for key deliverables like this. Consistent participation is essential to ensure we stay aligned with timelines and meet project expectations.
+
+Please treat this as a priority and ensure your availability for the rescheduled review.
+
+Thanks for your cooperation.
+
+Regards,
+XYZ
+===EMAIL_END===
+
+===EMAIL_START===
+From: Raj <pp@gmail.com>
+Subject: Unavailable between 2-5.30pm
+
+Hi Team,
+
+I will be unavailable between 2 to 5.30 pm. I will message once I am back.
+
+Thanks
+Raj
+===EMAIL_END===
