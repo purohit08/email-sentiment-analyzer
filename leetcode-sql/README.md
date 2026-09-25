@@ -1,8 +1,8 @@
 # LeetCode SQL — Road to 300
 
-Goal: solve **300** LeetCode SQL problems.
+Goal: solve **300** LeetCode SQL problems at **3–4 per day** (about 75–100 days).
 
-**Progress: 0 / 300**
+**Progress: 0 / 300** · Started: 2026-09-25
 
 ## Layout
 
